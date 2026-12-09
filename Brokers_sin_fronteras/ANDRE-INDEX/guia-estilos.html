@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guía de estilos del sitio web | Asociación Caminando</title>
+  <meta name="description" content="Guía de estilos interna: colores, tipografías, botones, componentes y reglas de maquetación de la web de la Asociación Caminando.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://asociacioncaminando.org/guia-estilos.html">
+  <link rel="icon" href="imagenes/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="imagenes/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="imagenes/favicon-180.png">
+  <meta name="theme-color" content="#F4B400">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="Asociación Caminando">
+  <meta property="og:title" content="Guía de estilos del sitio web | Asociación Caminando">
+  <meta property="og:description" content="Guía de estilos interna: colores, tipografías, botones, componentes y reglas de maquetación de la web de la Asociación Caminando.">
+  <meta property="og:url" content="https://asociacioncaminando.org/guia-estilos.html">
+  <meta property="og:image" content="https://asociacioncaminando.org/imagenes/compartir.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Asociación Caminando: apoyo a personas con discapacidad en Guadalajara">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://asociacioncaminando.org/" },
+      { "@type": "ListItem", "position": 2, "name": "Guía de estilos", "item": "https://asociacioncaminando.org/guia-estilos.html" }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="stylesheet" href="estilos-paginas.css">
+</head>
+<body>
+  <input type="checkbox" id="interruptor-menu-movil" class="solo-lectores">
+
+  <div class="contenedor-pagina" id="inicio">
+    <a href="#contenido-principal" class="enlace-saltar">Saltar al contenido principal</a>
+
+    <div class="barra-superior">
+      <div class="contenedor barra-superior__interior">
+        <span class="barra-superior__aviso">Asociación sin ánimo de lucro de apoyo a personas con discapacidad</span>
+        <nav class="enlaces-secundarios" aria-label="Enlaces institucionales secundarios">
+          <a href="#contacto">Contacto</a>
+          <a href="#ventana-socios">Área Socios</a>
+          <a href="actividades.html#revista-caminando">Sala de Prensa</a>
+        </nav>
+      </div>
+    </div>
+
+    <header class="cabecera-sitio">
+      <div class="contenedor cabecera-sitio__interior">
+        <a href="index.html" class="marca-asociacion" aria-label="Asociación Caminando - Inicio">
+          <div class="marca-asociacion__emblema" aria-hidden="true">
+            <svg viewBox="0 0 40 40" width="38" height="38">
+              <circle cx="20" cy="20" r="18" fill="#1A1A1A"/>
+              <path d="M17 8h6v9h9v6h-9v9h-6v-9H8v-6h9V8z" fill="#F4B400"/>
+              <circle cx="20" cy="20" r="3" fill="#FFFDF5"/>
+            </svg>
+          </div>
+          <div class="marca-asociacion__textos">
+            <span class="marca-asociacion__nombre">Asociación Caminando</span>
+            <span class="marca-asociacion__lema">Cada vez más cerca de las personas</span>
+          </div>
+        </a>
+
+        <nav class="navegacion-principal" aria-label="Navegación principal">
+          <ul class="navegacion-principal__lista">
+            <li class="elemento-menu">
+              <a href="index.html" class="elemento-menu__enlace">BIENVENIDA</a>
+            </li>
+            <li class="elemento-menu">
+              <a href="galeria.html" class="elemento-menu__enlace">GALERÍA</a>
+            </li>
+            <li class="elemento-menu">
+              <a href="hazte-socio.html" class="elemento-menu__enlace">HAZTE SOCIO</a>
+            </li>
+            <li class="elemento-menu tiene-desplegable">
+              <a href="actividades.html" class="elemento-menu__enlace" aria-haspopup="true">ACTIVIDADES
+                <svg class="flecha-desplegable" viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 7.5L10 12l4.5-4.5" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>
+              </a>
+              <div class="panel-desplegable" role="region" aria-label="Submenú Actividades">
+                <div class="panel-desplegable__lista">
+                  <a href="actividades.html#campamentos" class="tarjeta-desplegable">
+                    <strong>Campamentos de verano</strong>
+                    <span>Ocio inclusivo, respiro familiar y convivencia adaptada.</span>
+                  </a>
+                  <a href="actividades.html#memorias-anuales" class="tarjeta-desplegable">
+                    <strong>Memorias anuales</strong>
+                    <span>Balance de programas, impacto social y logros alcanzados.</span>
+                  </a>
+                  <a href="actividades.html#cuentas-anuales" class="tarjeta-desplegable">
+                    <strong>Cuentas anuales</strong>
+                    <span>Transparencia económica, subvenciones y auditoría.</span>
+                  </a>
+                  <a href="actividades.html#revista-caminando" class="tarjeta-desplegable">
+                    <strong>Revista Caminando</strong>
+                    <span>Publicación periódica con testimonios, noticias y reportajes.</span>
+                  </a>
+                </div>
+              </div>
+            </li>
+            <li class="elemento-menu">
+              <a href="talleres.html" class="elemento-menu__enlace">TALLERES</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="acciones-cabecera">
+          <details class="buscador-desplegable">
+            <summary class="boton-icono" aria-label="Búsqueda web">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2.2" fill="none"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+            </summary>
+            <div class="buscador-desplegable__caja">
+              <form action="actividades.html" method="get" class="formulario-busqueda">
+                <label for="campo-busqueda" class="solo-lectores">Buscar en Asociación Caminando</label>
+                <input type="search" id="campo-busqueda" name="q" placeholder="Ej. campamentos, talleres, subvenciones...">
+                <button type="submit" class="boton boton--amarillo boton--pequeno">Buscar</button>
+              </form>
+            </div>
+          </details>
+
+          <a href="talleres.html" class="boton boton--borde-oscuro ocultar-movil">TALLERES</a>
+          <a href="hazte-socio.html" class="boton boton--amarillo ocultar-movil">HAZTE SOCIO</a>
+
+          <label for="interruptor-menu-movil" class="boton-menu-movil" aria-label="Abrir menú desplegable">
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+        </div>
+      </div>
+
+      <nav class="cajon-menu-movil" aria-label="Menú desplegable móvil">
+        <div class="contenedor cajon-menu-movil__interior">
+          <div class="cajon-menu-movil__superior">
+            <label for="interruptor-menu-movil" class="cajon-menu-movil__cerrar" aria-label="Cerrar menú">✕</label>
+          </div>
+
+          <ul class="lista-menu-movil">
+            <li>
+              <a href="index.html" class="enlace-menu-movil">
+                <svg class="icono-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5z" fill="currentColor"/></svg>
+                <span>BIENVENIDA</span>
+              </a>
+            </li>
+            <li>
+              <a href="galeria.html" class="enlace-menu-movil">
+                <svg class="icono-menu" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="8.5" cy="10" r="1.5" fill="currentColor"/><path d="M21 16l-5-5-6 6-3-3-4 4" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                <span>GALERÍA</span>
+              </a>
+            </li>
+            <li>
+              <a href="hazte-socio.html" class="enlace-menu-movil">
+                <svg class="icono-menu" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5" fill="currentColor"/><path d="M3 19c0-3.3 2.7-6 6-6s6 2.7 6 6" fill="currentColor"/><path d="M19 8v6M16 11h6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+                <span>HAZTE SOCIO</span>
+              </a>
+            </li>
+            <li class="grupo-menu-movil">
+              <details>
+                <summary class="enlace-menu-movil enlace-menu-movil--resumen">
+                  <span class="enlace-menu-movil__izquierda">
+                    <svg class="icono-menu" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3.5 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    <span>ACTIVIDADES</span>
+                  </span>
+                  <svg class="flecha-desplegable" viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 7.5L10 12l4.5-4.5" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>
+                </summary>
+                <ul class="sublista-menu-movil">
+                  <li><a href="actividades.html#campamentos" class="enlace-submenu-movil"><span>Campamentos de verano</span></a></li>
+                  <li><a href="actividades.html#memorias-anuales" class="enlace-submenu-movil"><span>Memorias anuales</span></a></li>
+                  <li><a href="actividades.html#cuentas-anuales" class="enlace-submenu-movil"><span>Cuentas anuales</span></a></li>
+                  <li><a href="actividades.html#revista-caminando" class="enlace-submenu-movil"><span>Revista Caminando</span></a></li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <a href="talleres.html" class="enlace-menu-movil">
+                <svg class="icono-menu" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1L7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                <span>TALLERES</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main id="contenido-principal">
+      <section class="cabecera-pagina cabecera-pagina--oscura" aria-labelledby="titulo-pagina">
+        <div class="contenedor">
+          <nav class="migas" aria-label="Ruta de navegación">
+            <ol>
+              <li><a href="index.html">Inicio</a></li>
+              <li aria-current="page">Guía de estilos</li>
+            </ol>
+          </nav>
+          <div class="cabecera-pagina__interior">
+            <div>
+              <span class="etiqueta-destacada">DOCUMENTO INTERNO · v1.0</span>
+              <h1 id="titulo-pagina">Guía de estilos de la Asociación Caminando</h1>
+              <p>Colores, tipografías, componentes y reglas de maquetación que comparten todas las páginas. Todo lo que ves aquí usa las mismas clases que la web real.</p>
+            </div>
+            <div class="cabecera-pagina__acciones">
+              <a href="#colores" class="boton boton--amarillo">Colores</a>
+              <a href="#componentes" class="boton boton--borde-claro">Componentes</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <nav class="indice-pagina" aria-label="Apartados de la guía">
+        <div class="contenedor">
+          <ul>
+            <li><a href="#principios">Principios</a></li>
+            <li><a href="#colores">Colores</a></li>
+            <li><a href="#tipografia">Tipografía</a></li>
+            <li><a href="#componentes">Botones</a></li>
+            <li><a href="#etiquetas">Etiquetas</a></li>
+            <li><a href="#tarjetas">Tarjetas</a></li>
+            <li><a href="#formularios">Formularios</a></li>
+            <li><a href="#espaciado">Espaciado</a></li>
+            <li><a href="#estructura">Estructura</a></li>
+            <li><a href="#responsive">Responsive</a></li>
+            <li><a href="#nomenclatura">Nombres de clases</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <section id="principios" class="guia-bloque" aria-labelledby="g-principios">
+        <div class="contenedor">
+          <h2 id="g-principios">1. Principios</h2>
+          <p class="guia-bloque__intro">La web se dirige a personas con discapacidad, a sus familias y a socios de todas las edades. Por eso todo el diseño se apoya en cuatro ideas.</p>
+          <div class="cuadricula-ventajas">
+            <article class="tarjeta-ventaja"><h3>Legible</h3><p>Atkinson Hyperlegible en el cuerpo, 16 px mínimo e interlineado 1.6.</p></article>
+            <article class="tarjeta-ventaja"><h3>Contraste alto</h3><p>Negro #1A1A1A sobre amarillo o crema. Nunca texto amarillo sobre blanco.</p></article>
+            <article class="tarjeta-ventaja"><h3>Bordes marcados</h3><p>Bordes de 2–3 px oscuros y sombra «sólida» bajo los botones principales.</p></article>
+            <article class="tarjeta-ventaja"><h3>Cero JavaScript</h3><p>Menú, modales, filtros y acordeones con CSS: checkbox, :target y &lt;details&gt;.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section id="colores" class="guia-bloque" aria-labelledby="g-colores">
+        <div class="contenedor">
+          <h2 id="g-colores">2. Paleta de colores</h2>
+          <p class="guia-bloque__intro">Todos los colores están en <code>:root</code> dentro de <code>estilos.css</code>. En el CSS nunca se escribe el hexadecimal directamente: se usa <code>var(--nombre)</code>.</p>
+          <div class="cuadricula-muestras">
+            <div class="muestra-color">
+              <div class="muestra-color__chip" style="background: var(--amarillo-principal);"></div>
+              <div class="muestra-color__datos">
+                <strong>Amarillo principal</strong>
+                <code>--amarillo-principal</code>
+                <span>#F4B400</span>
+                <span>Color de marca. Botones principales, bordes destacados, cabeceras.</span>
+              </div>
+            </div>
+            <div class="muestra-color">
+              <div class="muestra-color__chip" style="background: var(--amarillo-brillante);"></div>
+              <div class="muestra-color__datos">
+                <strong>Amarillo brillante</strong>
+                <code>--amarillo-brillante</code>
+                <span>#FFCA28</span>
+                <span>Hover de botones y texto sobre fondo oscuro.</span>
+              </div>
+            </div>
+            <div class="muestra-color">
+              <div class="muestra-color__chip" style="background: var(--amarillo-intenso);"></div>
+              <div class="muestra-color__datos">
+                <strong>Amarillo intenso</strong>
+                <code>--amarillo-intenso</code>
+                <span>#D99B00</span>
+                <span>Bordes de franjas de aviso.</span>
+              </div>
+            </div>
+            <div class="muestra-color">
+              <div class="muestra-color__chip" style="background: var(--amarillo-suave);"></div>
+              <div class="muestra-color__datos">
+                <strong>Amarillo suave</strong>
+                <code>--amarillo-suave</code>
+                <span>#FEF3C7</span>
+                <span>Fondos de etiquetas, hover suave.</span>
+              </div>
+            </div>
+            <div class="muestra-color">
+              <div class="muestra-color__chip" style="background: var(--fondo-crema);"></div>
+              <div class="muestra-color__datos">
+                <strong>Crema</strong>
+                <code>--fondo-crema</code>
+                <span>#FFF9E2</span>
+                <span>Fondo de secciones alternas.</span>
+              </div>
+            </div>
+            <div class="muestra-color">
+              <div class="muestra-color__chip" style="background: var(--fondo-pagina);"></div>
+              <div class="muestra-color__datos">
+                <strong>Fondo de página</strong>
+                <code>--fondo-pagina</code>
+                <span>#FFFDF5</span>
+                <span>Fondo general del body.</span>
+              </div>
+            </div>
+            <div class="muestra-color">
+              <div class="muestra-color__chip" style="background: var(--texto-oscuro);"></div>
+              <div class="muestra-color__datos">
+                <strong>Texto oscuro</strong>
+                <code>--texto-oscuro</code>
+                <span>#1A1A1A</span>
+                <span>Texto principal, bordes fuertes, fondos oscuros.</span>
+              </div>
+            </div>
+            <div class="muestra-color">
+              <div class="muestra-color__chip" style="background: var(--texto-secundario);"></div>
+              <div class="muestra-color__datos">
+                <strong>Texto secundario</strong>
+                <code>--texto-secundario</code>
+                <span>#3D3828</span>
+                <span>Párrafos dentro de tarjetas.</span>
+              </div>
+            </div>
+            <div class="muestra-color">
+              <div class="muestra-color__chip" style="background: var(--texto-apagado);"></div>
+              <div class="muestra-color__datos">
+                <strong>Texto apagado</strong>
+                <code>--texto-apagado</code>
+                <span>#5C5540</span>
+                <span>Datos secundarios y metadatos.</span>
+              </div>
+            </div>
+            <div class="muestra-color">
+              <div class="muestra-color__chip" style="background: var(--borde-suave);"></div>
+              <div class="muestra-color__datos">
+                <strong>Borde suave</strong>
+                <code>--borde-suave</code>
+                <span>#E8DCB5</span>
+                <span>Bordes de tarjetas en reposo.</span>
+              </div>
+            </div>
+            <div class="muestra-color">
+              <div class="muestra-color__chip" style="background: var(--verde-oliva-menu);"></div>
+              <div class="muestra-color__datos">
+                <strong>Verde oliva</strong>
+                <code>--verde-oliva-menu</code>
+                <span>#9C9E31</span>
+                <span>Menú móvil y acentos de naturaleza.</span>
+              </div>
+            </div>
+            <div class="muestra-color">
+              <div class="muestra-color__chip" style="background: var(--granate-menu);"></div>
+              <div class="muestra-color__datos">
+                <strong>Granate</strong>
+                <code>--granate-menu</code>
+                <span>#7A1C1C</span>
+                <span>Enlaces del menú móvil sobre oliva.</span>
+              </div>
+            </div>
+          </div>
+          <div class="lista-reglas" style="margin-top: 24px;">
+            <div class="regla regla--si"><h3>Sí</h3><p>Texto oscuro sobre amarillo principal o brillante. Texto amarillo brillante sobre fondo oscuro.</p></div>
+            <div class="regla regla--no"><h3>No</h3><p>Texto amarillo sobre blanco o crema: no se lee. El amarillo nunca es color de texto sobre fondos claros.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="tipografia" class="guia-bloque" aria-labelledby="g-tipografia">
+        <div class="contenedor">
+          <h2 id="g-tipografia">3. Tipografía</h2>
+          <p class="guia-bloque__intro">Dos familias de Google Fonts. <code>--tipografia-titulos</code>: Plus Jakarta Sans (500–800) para títulos, botones y etiquetas. <code>--tipografia-cuerpo</code>: Atkinson Hyperlegible (400 y 700), diseñada para personas con baja visión.</p>
+          <div class="muestra-tipo">
+            <span class="muestra-tipo__meta">h1 · Jakarta 800<br>clamp(2rem, 4vw, 3.2rem)</span>
+            <span style="font-family: var(--tipografia-titulos); font-weight: 800; font-size: clamp(2rem, 4vw, 3.2rem); line-height: 1.2;">Caminando juntos</span>
+          </div>
+          <div class="muestra-tipo">
+            <span class="muestra-tipo__meta">h2 · Jakarta 800<br>clamp(1.6rem, 2.6vw, 2.2rem)</span>
+            <span style="font-family: var(--tipografia-titulos); font-weight: 800; font-size: clamp(1.6rem, 2.6vw, 2.2rem); line-height: 1.2;">Talleres de autonomía</span>
+          </div>
+          <div class="muestra-tipo">
+            <span class="muestra-tipo__meta">h3 · Jakarta 800<br>1.1rem – 1.25rem</span>
+            <span style="font-family: var(--tipografia-titulos); font-weight: 800; font-size: 1.25rem;">Campamento de verano</span>
+          </div>
+          <div class="muestra-tipo">
+            <span class="muestra-tipo__meta">Antetítulo · Jakarta 800<br>0.82rem · mayúsculas</span>
+            <span><span class="antetitulo">TALLERES Y FORMACIÓN</span></span>
+          </div>
+          <div class="muestra-tipo">
+            <span class="muestra-tipo__meta">Párrafo · Atkinson 400<br>1rem / 1.6</span>
+            <span>Fomentamos el desarrollo personal y la comunicación mediante talleres adaptados a las capacidades de cada persona.</span>
+          </div>
+          <div class="muestra-tipo">
+            <span class="muestra-tipo__meta">Dato secundario<br>0.82rem · --texto-apagado</span>
+            <span class="dato-secundario">Edición 2026 · Publicación trimestral</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="componentes" class="guia-bloque" aria-labelledby="g-botones">
+        <div class="contenedor">
+          <h2 id="g-botones">4. Botones</h2>
+          <p class="guia-bloque__intro">Clase base <code>.boton</code> + un modificador de color + (opcional) un modificador de tamaño. Al pasar el ratón suben 1 px. Máximo un botón amarillo por bloque: es la acción principal.</p>
+          <div class="fila-muestras">
+            <a href="#componentes" class="boton boton--amarillo">boton--amarillo</a>
+            <a href="#componentes" class="boton boton--oscuro">boton--oscuro</a>
+            <a href="#componentes" class="boton boton--claro">boton--claro</a>
+            <a href="#componentes" class="boton boton--borde-oscuro">boton--borde-oscuro</a>
+          </div>
+          <div class="fila-muestras fila-muestras--oscura">
+            <a href="#componentes" class="boton boton--amarillo">Sobre oscuro</a>
+            <a href="#componentes" class="boton boton--borde-claro">boton--borde-claro</a>
+          </div>
+          <div class="fila-muestras">
+            <a href="#componentes" class="boton boton--amarillo boton--pequeno">boton--pequeno</a>
+            <a href="#componentes" class="boton boton--amarillo">normal</a>
+            <a href="#componentes" class="boton boton--amarillo boton--grande">boton--grande</a>
+          </div>
+          <div class="fila-muestras">
+            <a href="#componentes" class="enlace-flecha">.enlace-flecha →</a>
+            <a href="#componentes" class="enlace-negrita">.enlace-negrita →</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="etiquetas" class="guia-bloque" aria-labelledby="g-etiquetas">
+        <div class="contenedor">
+          <h2 id="g-etiquetas">5. Etiquetas e insignias</h2>
+          <p class="guia-bloque__intro">Siempre en MAYÚSCULAS y con pocas palabras. Sirven para situar al usuario, no para repetir el título.</p>
+          <div class="fila-muestras">
+            <span class="etiqueta-destacada" style="margin: 0;">etiqueta-destacada</span>
+            <span class="etiqueta-destacada etiqueta-destacada--oscura" style="margin: 0;">--oscura</span>
+            <span class="antetitulo" style="margin: 0;">ANTETÍTULO</span>
+            <span class="insignia-taller" style="margin: 0;">INSIGNIA-TALLER</span>
+            <span class="insignia-taller insignia-taller--oscura" style="margin: 0;">--OSCURA</span>
+            <span class="franja-aviso__etiqueta">FRANJA-AVISO</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="tarjetas" class="guia-bloque" aria-labelledby="g-tarjetas">
+        <div class="contenedor">
+          <h2 id="g-tarjetas">6. Tarjetas</h2>
+          <p class="guia-bloque__intro">Fondo blanco, borde <code>2px solid var(--borde-suave)</code>, radio <code>--radio-mediano</code>. Al pasar el ratón el borde pasa a oscuro y la tarjeta sube 4 px. La variante <code>--destacada</code> usa degradado amarillo y solo una por fila.</p>
+          <div class="cuadricula-talleres">
+            <article class="tarjeta-taller">
+              <div><span class="insignia-taller">NORMAL</span><h3>.tarjeta-taller</h3></div>
+              <p>Para listados de talleres, ventajas o servicios.</p>
+              <a href="#tarjetas" class="boton boton--borde-oscuro">Acción secundaria</a>
+            </article>
+            <article class="tarjeta-taller tarjeta-taller--destacada">
+              <div><span class="insignia-taller insignia-taller--oscura">DESTACADA</span><h3>.tarjeta-taller--destacada</h3></div>
+              <p>Solo una por fila, para lo que queremos promocionar.</p>
+              <a href="#tarjetas" class="boton boton--oscuro">Acción principal</a>
+            </article>
+            <div class="tarjeta-cifra" style="display: flex; flex-direction: column; justify-content: center;">
+              <span class="tarjeta-cifra__numero">96%</span>
+              <span class="tarjeta-cifra__descripcion">.tarjeta-cifra · solo sobre fondo oscuro</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="formularios" class="guia-bloque" aria-labelledby="g-formularios">
+        <div class="contenedor">
+          <h2 id="g-formularios">7. Formularios</h2>
+          <p class="guia-bloque__intro">Cada campo va en un <code>.grupo-campo</code> con su <code>&lt;label for&gt;</code> visible. Los grupos se ordenan en <code>&lt;fieldset&gt;</code> numerados. El foco muestra un halo amarillo de 4 px.</p>
+          <form class="formulario-alta" action="#formularios" method="get" style="max-width: 620px;">
+            <fieldset>
+              <legend><span>1</span>legend numerado</legend>
+              <div class="fila-campos">
+                <div class="grupo-campo">
+                  <label for="g-nombre">Campo de texto</label>
+                  <input type="text" id="g-nombre" placeholder="Placeholder de ejemplo">
+                </div>
+                <div class="grupo-campo">
+                  <label for="g-select">Desplegable</label>
+                  <select id="g-select"><option>Opción 1</option><option>Opción 2</option></select>
+                </div>
+              </div>
+              <div class="cuadricula-cuotas">
+                <label class="opcion-cuota"><input type="radio" name="g-cuota" checked><span>Seleccionada</span></label>
+                <label class="opcion-cuota"><input type="radio" name="g-cuota"><span>Opción</span></label>
+                <label class="opcion-cuota"><input type="radio" name="g-cuota"><span>Opción</span></label>
+              </div>
+              <span class="ayuda-campo">.ayuda-campo: texto de ayuda bajo un campo.</span>
+            </fieldset>
+          </form>
+        </div>
+      </section>
+
+      <section id="espaciado" class="guia-bloque" aria-labelledby="g-espaciado">
+        <div class="contenedor">
+          <h2 id="g-espaciado">8. Espaciado, radios y sombras</h2>
+          <p class="guia-bloque__intro">Contenedor máximo de 1240 px con 20 px de margen lateral. Las secciones tienen 64 px de padding vertical. Los huecos de las cuadrículas van de 18 a 24 px.</p>
+          <div class="muestra-espacio"><span style="width: 8px;"></span><span><code>--radio-pequeno</code> 8 px · botones, campos</span></div>
+          <div class="muestra-espacio"><span style="width: 14px;"></span><span><code>--radio-mediano</code> 14 px · tarjetas, modales</span></div>
+          <div class="muestra-espacio"><span style="width: 22px;"></span><span><code>--radio-grande</code> 22 px · ilustraciones del hero</span></div>
+          <div class="muestra-espacio"><span style="width: 24px;"></span><span>24 px · gap de cuadrículas</span></div>
+          <div class="muestra-espacio"><span style="width: 64px;"></span><span>64 px · padding de <code>.seccion</code></span></div>
+          <div class="cuadricula-documentos" style="margin-top: 24px;">
+            <div class="regla" style="box-shadow: var(--sombra-ligera);"><h3>--sombra-ligera</h3><p>Tarjetas en reposo y cabecera.</p></div>
+            <div class="regla" style="box-shadow: var(--sombra-media);"><h3>--sombra-media</h3><p>Tarjetas en hover y destacadas.</p></div>
+            <div class="regla" style="box-shadow: var(--sombra-fuerte);"><h3>--sombra-fuerte</h3><p>Desplegables y ventanas modales.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="estructura" class="guia-bloque" aria-labelledby="g-estructura">
+        <div class="contenedor">
+          <h2 id="g-estructura">9. Estructura de una página interior</h2>
+          <p class="guia-bloque__intro">Todas las páginas siguen el mismo esqueleto: <code>header</code> (logo + nav), <code>main</code> con <code>section</code> y <code>article</code>, <code>aside</code> para el contenido que se podría quitar, y <code>footer</code> con nav, <code>address</code> y mapa en <code>iframe</code>.</p>
+          <ol class="lista-pasos">
+            <li><h3>.cabecera-pagina</h3><p>Migas de pan, etiqueta, el único h1 de la página y como mucho dos botones.</p></li>
+            <li><h3>.seccion</h3><p>Alternar fondo blanco y <code>.seccion--crema</code>. Cada una empieza con <code>.encabezado-seccion</code> (antetítulo + h2).</p></li>
+            <li><h3>.franja-impacto</h3><p>Opcional. Cifras sobre fondo oscuro para romper el ritmo.</p></li>
+            <li><h3>.franja-atencion</h3><p>CTA final amarillo a todo el ancho, siempre antes del footer.</p></li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="responsive" class="guia-bloque" aria-labelledby="g-responsive">
+        <div class="contenedor">
+          <h2 id="g-responsive">10. Responsive</h2>
+          <p class="guia-bloque__intro">Dos puntos de corte, iguales en las dos hojas de estilo. El menú pasa a hamburguesa (checkbox + label, sin JS) en tablet.</p>
+          <div class="envoltorio-tabla">
+            <table class="tabla-datos">
+              <thead><tr><th scope="col">Pantalla</th><th scope="col">Ancho</th><th scope="col">Qué cambia</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Escritorio</th><td>&gt; 1024 px</td><td>Menú horizontal, cuadrículas de 3–4 columnas, aside al lado.</td></tr>
+                <tr><th scope="row">Tablet / portátil pequeño</th><td>≤ 1024 px</td><td>Menú hamburguesa, cuadrículas a 2 columnas, aside debajo.</td></tr>
+                <tr><th scope="row">Móvil</th><td>≤ 720 px</td><td>Todo a 1 columna, se ocultan los botones de la cabecera (<code>.ocultar-movil</code>).</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="nomenclatura" class="guia-bloque" aria-labelledby="g-nomenclatura">
+        <div class="contenedor">
+          <h2 id="g-nomenclatura">11. Nombres de clases</h2>
+          <p class="guia-bloque__intro">Clases en español, descriptivas y con formato BEM: <code>bloque__elemento--modificador</code>. Nada de ids para dar estilo, salvo los que necesitan <code>:target</code> o <code>:checked</code>.</p>
+          <div class="lista-reglas">
+            <div class="regla regla--si"><h3>Sí</h3><p><code>.tarjeta-taller__imagen</code>, <code>.boton--amarillo</code>, <code>.cuadricula-fotos</code></p></div>
+            <div class="regla regla--no"><h3>No</h3><p><code>.card2</code>, <code>.amarilloBtn</code>, <code>.div-grande</code>, estilos con <code>#id</code></p></div>
+            <div class="regla regla--si"><h3>Archivos</h3><p><code>estilos.css</code> (base y portada) + <code>estilos-paginas.css</code> (páginas interiores). Siempre en ese orden.</p></div>
+            <div class="regla regla--si"><h3>Imágenes</h3><p>Carpeta <code>imagenes/</code>, nombres en minúscula con guiones: <code>taller-cocina.svg</code>. Siempre con <code>alt</code>, <code>width</code> y <code>height</code>.</p></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contacto" class="pie-sitio">
+      <div class="contenedor pie-sitio__superior">
+        <div class="pie-marca">
+          <div class="marca-asociacion marca-asociacion--clara">
+            <div class="marca-asociacion__emblema" aria-hidden="true">
+              <svg viewBox="0 0 40 40" width="36" height="36">
+                <circle cx="20" cy="20" r="18" fill="#F4B400"/>
+                <path d="M17 8h6v9h9v6h-9v9h-6v-9H8v-6h9V8z" fill="#1A1A1A"/>
+              </svg>
+            </div>
+            <div class="marca-asociacion__textos">
+              <span class="marca-asociacion__nombre">Asociación Caminando</span>
+              <span class="marca-asociacion__lema">Cada vez más cerca de las personas</span>
+            </div>
+          </div>
+          <p class="pie-descripcion">Entidad dedicada al apoyo integral de personas con discapacidad y sus familias mediante talleres, campamentos de verano, ocio inclusivo y defensa de derechos.</p>
+          <div class="pie-botones">
+            <a href="hazte-socio.html" class="boton boton--amarillo boton--pequeno">HAZTE SOCIO</a>
+            <a href="talleres.html" class="boton boton--borde-claro boton--pequeno">VER TALLERES</a>
+          </div>
+        </div>
+
+        <nav class="pie-columna" aria-label="Navegación del pie">
+          <h2>Navegación</h2>
+          <ul>
+            <li><a href="index.html">Bienvenida</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+            <li><a href="hazte-socio.html">Hazte socio</a></li>
+            <li><a href="actividades.html">Actividades</a></li>
+            <li><a href="talleres.html">Talleres</a></li>
+          </ul>
+        </nav>
+
+        <nav class="pie-columna" aria-label="Transparencia">
+          <h2>Transparencia</h2>
+          <ul>
+            <li><a href="actividades.html#memorias-anuales">Memorias anuales</a></li>
+            <li><a href="actividades.html#cuentas-anuales">Cuentas anuales</a></li>
+            <li><a href="actividades.html#revista-caminando">Revista Caminando</a></li>
+            <li><a href="actividades.html#campamentos">Campamentos de verano</a></li>
+          </ul>
+        </nav>
+
+        <div class="pie-columna">
+          <h2>Contacto y Atención</h2>
+          <address class="pie-direccion">
+            <span>Calle Ejemplo, 12 · 19001 Guadalajara</span>
+            <a href="tel:+34949000000">949 000 000</a>
+            <a href="mailto:info@asociacioncaminando.org">info@asociacioncaminando.org</a>
+            <span>Lunes a viernes · 9:00 – 14:00</span>
+          </address>
+          <a href="#ventana-socios" class="pie-acceso">Área privada de socios →</a>
+        </div>
+      </div>
+
+      <div class="contenedor pie-mapa">
+        <iframe src="https://www.google.com/maps?q=Guadalajara,+España&amp;output=embed" title="Mapa de la ubicación de la Asociación Caminando en Guadalajara" loading="lazy"></iframe>
+      </div>
+
+      <div class="pie-sitio__inferior">
+        <div class="contenedor pie-sitio__inferior-interior">
+          <p>Asociación Caminando 2026. Todos los derechos reservados. | Entidad sin ánimo de lucro.</p>
+          <div class="enlaces-legales">
+            <a href="#inicio">Aviso Legal</a>
+            <a href="#inicio">Política de Privacidad</a>
+            <a href="#inicio">Política de Cookies</a>
+            <a href="#inicio">Volver arriba ↑</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <div id="ventana-socios" class="ventana-modal" role="dialog" aria-modal="true" aria-labelledby="titulo-area-socios">
+      <div class="ventana-modal__caja">
+        <div class="ventana-modal__cabecera">
+          <h2 id="titulo-area-socios">Área Privada de Socios y Familias</h2>
+          <a href="#contenido-principal" class="ventana-modal__cerrar" aria-label="Cerrar ventana">✕</a>
+        </div>
+        <form action="#contenido-principal" method="get" class="formulario-modal">
+          <div class="grupo-campo">
+            <label for="usuario-nif">NIF / Correo de socio</label>
+            <input type="text" id="usuario-nif" required placeholder="00000000X">
+          </div>
+          <div class="grupo-campo">
+            <label for="usuario-clave">Contraseña</label>
+            <input type="password" id="usuario-clave" required placeholder="••••••••">
+          </div>
+          <button type="submit" class="boton boton--amarillo boton--ancho-completo">Acceder</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

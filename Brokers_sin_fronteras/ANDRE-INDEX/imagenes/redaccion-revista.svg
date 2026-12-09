@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340">
+  <rect width="600" height="340" fill="#FDE68A"/>
+  <g transform="rotate(-6 300 190)">
+    <rect x="170" y="90" width="260" height="200" rx="8" fill="#FFFDF5" stroke="#1A1A1A" stroke-width="4"/>
+    <rect x="190" y="110" width="220" height="40" rx="4" fill="#1A1A1A"/>
+    <text x="300" y="137" text-anchor="middle" fill="#FFCA28" font-family="sans-serif" font-weight="800" font-size="18">CAMINANDO</text>
+    <rect x="190" y="165" width="100" height="80" rx="4" fill="#F4B400"/>
+    <rect x="305" y="170" width="105" height="8" rx="4" fill="#5C5540"/>
+    <rect x="305" y="188" width="90" height="8" rx="4" fill="#5C5540"/>
+    <rect x="305" y="206" width="100" height="8" rx="4" fill="#5C5540"/>
+    <rect x="305" y="224" width="70" height="8" rx="4" fill="#5C5540"/>
+  </g>
+  <rect x="440" y="170" width="16" height="120" rx="6" fill="#1A1A1A" transform="rotate(25 448 230)"/>
+  <rect x="28" y="26" width="230" height="34" rx="17" fill="#1A1A1A"/>
+  <text x="143" y="48" text-anchor="middle" fill="#FFCA28" font-family="sans-serif" font-weight="800" font-size="14">REDACCIÓN DE LA REVISTA</text>
+</svg>
