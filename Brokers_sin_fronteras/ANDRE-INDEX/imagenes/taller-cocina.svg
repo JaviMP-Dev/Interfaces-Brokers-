@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340">
+  <rect width="600" height="340" fill="#FFF9E2"/>
+  <rect y="250" width="600" height="90" fill="#1A1A1A"/>
+  <rect y="240" width="600" height="14" fill="#F4B400"/>
+  <rect x="150" y="170" width="170" height="70" rx="14" fill="#FFFDF5" stroke="#1A1A1A" stroke-width="4"/>
+  <rect x="130" y="160" width="210" height="16" rx="8" fill="#1A1A1A"/>
+  <path d="M190 150 q10 -25 0 -45 M235 150 q10 -25 0 -45 M280 150 q10 -25 0 -45" stroke="#D99B00" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <circle cx="450" cy="205" r="34" fill="#F4B400" stroke="#1A1A1A" stroke-width="4"/>
+  <circle cx="450" cy="205" r="16" fill="#9C9E31"/>
+  <rect x="380" y="120" width="12" height="80" rx="6" fill="#1A1A1A"/>
+  <ellipse cx="386" cy="115" rx="16" ry="22" fill="#1A1A1A"/>
+  <rect x="28" y="26" width="200" height="34" rx="17" fill="#1A1A1A"/>
+  <text x="128" y="48" text-anchor="middle" fill="#FFCA28" font-family="sans-serif" font-weight="800" font-size="14">TALLER DE COCINA</text>
+</svg>

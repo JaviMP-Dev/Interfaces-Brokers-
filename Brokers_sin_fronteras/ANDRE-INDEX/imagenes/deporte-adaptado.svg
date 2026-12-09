@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340">
+  <rect width="600" height="340" fill="#F4B400"/>
+  <rect y="230" width="600" height="110" fill="#9C9E31"/>
+  <path d="M0 230 H600" stroke="#FFFDF5" stroke-width="5"/>
+  <circle cx="300" cy="285" r="34" fill="none" stroke="#FFFDF5" stroke-width="5"/>
+  <circle cx="200" cy="200" r="40" fill="none" stroke="#1A1A1A" stroke-width="8"/>
+  <circle cx="200" cy="200" r="6" fill="#1A1A1A"/>
+  <rect x="190" y="120" width="44" height="60" rx="12" fill="#FFFDF5" stroke="#1A1A1A" stroke-width="4"/>
+  <circle cx="212" cy="98" r="18" fill="#1A1A1A"/>
+  <circle cx="430" cy="150" r="30" fill="#FFFDF5" stroke="#1A1A1A" stroke-width="4"/>
+  <path d="M400 150 H460 M430 120 V180 M409 129 Q430 150 409 171 M451 129 Q430 150 451 171" stroke="#1A1A1A" stroke-width="3" fill="none"/>
+  <rect x="28" y="26" width="210" height="34" rx="17" fill="#1A1A1A"/>
+  <text x="133" y="48" text-anchor="middle" fill="#FFCA28" font-family="sans-serif" font-weight="800" font-size="14">DEPORTE INCLUSIVO</text>
+</svg>

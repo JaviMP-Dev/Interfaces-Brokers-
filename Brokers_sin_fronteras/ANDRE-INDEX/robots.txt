@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /guia-estilos.html
+
+Sitemap: https://asociacioncaminando.org/sitemap.xml

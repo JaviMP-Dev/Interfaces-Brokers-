@@ -3,12 +3,51 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Asociación Caminando — Apoyo a personas con discapacidad, inclusión, actividades, talleres y transparencia.">
+  <meta name="description" content="Asociación Caminando: apoyo a personas con discapacidad y sus familias en Guadalajara. Talleres, campamentos de verano inclusivos y transparencia.">
   <title>Asociación Caminando | Cada vez más cerca de las personas</title>
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://asociacioncaminando.org/">
+  <link rel="icon" href="imagenes/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="imagenes/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="imagenes/favicon-180.png">
+  <meta name="theme-color" content="#F4B400">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="Asociación Caminando">
+  <meta property="og:title" content="Asociación Caminando | Cada vez más cerca de las personas">
+  <meta property="og:description" content="Asociación Caminando: apoyo a personas con discapacidad y sus familias en Guadalajara. Talleres, campamentos de verano inclusivos y transparencia.">
+  <meta property="og:url" content="https://asociacioncaminando.org/">
+  <meta property="og:image" content="https://asociacioncaminando.org/imagenes/compartir.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Asociación Caminando: apoyo a personas con discapacidad en Guadalajara">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NGO",
+    "name": "Asociación Caminando",
+    "alternateName": "Caminando",
+    "description": "Asociación sin ánimo de lucro de apoyo a personas con discapacidad y sus familias en Guadalajara.",
+    "url": "https://asociacioncaminando.org/",
+    "logo": "https://asociacioncaminando.org/imagenes/favicon-512.png",
+    "email": "info@asociacioncaminando.org",
+    "telephone": "+34949000000",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Calle Ejemplo, 12",
+      "postalCode": "19001",
+      "addressLocality": "Guadalajara",
+      "addressCountry": "ES"
+    },
+    "openingHours": "Mo-Fr 09:00-14:00"
+  }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="estilos.css">
+  <link rel="stylesheet" href="estilos-paginas.css">
 </head>
 <body>
   <input type="checkbox" id="interruptor-menu-movil" class="solo-lectores">
@@ -22,14 +61,14 @@
         <nav class="enlaces-secundarios" aria-label="Enlaces institucionales secundarios">
           <a href="#contacto">Contacto</a>
           <a href="#ventana-socios">Área Socios</a>
-          <a href="#actividades">Sala de Prensa</a>
+          <a href="actividades.html#revista-caminando">Sala de Prensa</a>
         </nav>
       </div>
     </div>
 
     <header class="cabecera-sitio">
       <div class="contenedor cabecera-sitio__interior">
-        <a href="#" class="marca-asociacion" aria-label="Asociación Caminando - Inicio">
+        <a href="index.html" class="marca-asociacion" aria-label="Asociación Caminando - Inicio">
           <div class="marca-asociacion__emblema" aria-hidden="true">
             <svg viewBox="0 0 40 40" width="38" height="38">
               <circle cx="20" cy="20" r="18" fill="#1A1A1A"/>
@@ -46,34 +85,33 @@
         <nav class="navegacion-principal" aria-label="Navegación principal">
           <ul class="navegacion-principal__lista">
             <li class="elemento-menu">
-              <a href="#bienvenida" class="elemento-menu__enlace">BIENVENIDA</a>
+              <a href="index.html" class="elemento-menu__enlace elemento-menu__enlace--activo" aria-current="page">BIENVENIDA</a>
             </li>
             <li class="elemento-menu">
-              <a href="#galeria" class="elemento-menu__enlace">GALERÍA</a>
+              <a href="galeria.html" class="elemento-menu__enlace">GALERÍA</a>
             </li>
             <li class="elemento-menu">
-              <a href="#ventana-alta-socio" class="elemento-menu__enlace">HAZTE SOCIO</a>
+              <a href="hazte-socio.html" class="elemento-menu__enlace">HAZTE SOCIO</a>
             </li>
             <li class="elemento-menu tiene-desplegable">
-              <a href="#actividades" class="elemento-menu__enlace" aria-haspopup="true">
-                ACTIVIDADES
+              <a href="actividades.html" class="elemento-menu__enlace" aria-haspopup="true">ACTIVIDADES
                 <svg class="flecha-desplegable" viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 7.5L10 12l4.5-4.5" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>
               </a>
               <div class="panel-desplegable" role="region" aria-label="Submenú Actividades">
                 <div class="panel-desplegable__lista">
-                  <a href="#campamentos" class="tarjeta-desplegable">
+                  <a href="actividades.html#campamentos" class="tarjeta-desplegable">
                     <strong>Campamentos de verano</strong>
                     <span>Ocio inclusivo, respiro familiar y convivencia adaptada.</span>
                   </a>
-                  <a href="#memorias-anuales" class="tarjeta-desplegable">
+                  <a href="actividades.html#memorias-anuales" class="tarjeta-desplegable">
                     <strong>Memorias anuales</strong>
                     <span>Balance de programas, impacto social y logros alcanzados.</span>
                   </a>
-                  <a href="#cuentas-anuales" class="tarjeta-desplegable">
+                  <a href="actividades.html#cuentas-anuales" class="tarjeta-desplegable">
                     <strong>Cuentas anuales</strong>
                     <span>Transparencia económica, subvenciones y auditoría.</span>
                   </a>
-                  <a href="#revista-caminando" class="tarjeta-desplegable">
+                  <a href="actividades.html#revista-caminando" class="tarjeta-desplegable">
                     <strong>Revista Caminando</strong>
                     <span>Publicación periódica con testimonios, noticias y reportajes.</span>
                   </a>
@@ -81,7 +119,7 @@
               </div>
             </li>
             <li class="elemento-menu">
-              <a href="#talleres" class="elemento-menu__enlace">TALLERES</a>
+              <a href="talleres.html" class="elemento-menu__enlace">TALLERES</a>
             </li>
           </ul>
         </nav>
@@ -92,7 +130,7 @@
               <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2.2" fill="none"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
             </summary>
             <div class="buscador-desplegable__caja">
-              <form action="#actividades" method="get" class="formulario-busqueda">
+              <form action="actividades.html" method="get" class="formulario-busqueda">
                 <label for="campo-busqueda" class="solo-lectores">Buscar en Asociación Caminando</label>
                 <input type="search" id="campo-busqueda" name="q" placeholder="Ej. campamentos, talleres, subvenciones...">
                 <button type="submit" class="boton boton--amarillo boton--pequeno">Buscar</button>
@@ -100,8 +138,8 @@
             </div>
           </details>
 
-          <a href="#talleres" class="boton boton--borde-oscuro ocultar-movil">TALLERES</a>
-          <a href="#ventana-alta-socio" class="boton boton--amarillo ocultar-movil">HAZTE SOCIO</a>
+          <a href="talleres.html" class="boton boton--borde-oscuro ocultar-movil">TALLERES</a>
+          <a href="hazte-socio.html" class="boton boton--amarillo ocultar-movil">HAZTE SOCIO</a>
 
           <label for="interruptor-menu-movil" class="boton-menu-movil" aria-label="Abrir menú desplegable">
             <span></span>
@@ -119,25 +157,25 @@
 
           <ul class="lista-menu-movil">
             <li>
-              <a href="#bienvenida" class="enlace-menu-movil">
+              <a href="index.html" class="enlace-menu-movil">
                 <svg class="icono-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5z" fill="currentColor"/></svg>
                 <span>BIENVENIDA</span>
               </a>
             </li>
             <li>
-              <a href="#galeria" class="enlace-menu-movil">
+              <a href="galeria.html" class="enlace-menu-movil">
                 <svg class="icono-menu" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="8.5" cy="10" r="1.5" fill="currentColor"/><path d="M21 16l-5-5-6 6-3-3-4 4" fill="none" stroke="currentColor" stroke-width="2"/></svg>
                 <span>GALERÍA</span>
               </a>
             </li>
             <li>
-              <a href="#ventana-alta-socio" class="enlace-menu-movil">
+              <a href="hazte-socio.html" class="enlace-menu-movil">
                 <svg class="icono-menu" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5" fill="currentColor"/><path d="M3 19c0-3.3 2.7-6 6-6s6 2.7 6 6" fill="currentColor"/><path d="M19 8v6M16 11h6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
                 <span>HAZTE SOCIO</span>
               </a>
             </li>
             <li class="grupo-menu-movil">
-              <details open>
+              <details>
                 <summary class="enlace-menu-movil enlace-menu-movil--resumen">
                   <span class="enlace-menu-movil__izquierda">
                     <svg class="icono-menu" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3.5 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
@@ -146,29 +184,15 @@
                   <svg class="flecha-desplegable" viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 7.5L10 12l4.5-4.5" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>
                 </summary>
                 <ul class="sublista-menu-movil">
-                  <li>
-                    <a href="#memorias-anuales" class="enlace-submenu-movil">
-                      <svg class="icono-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6V3z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 12h6M9 16h6" stroke="currentColor" stroke-width="2"/></svg>
-                      <span>Memorias anuales</span>
-                    </a>
-                  </li>
-                  <li>
-                    <a href="#cuentas-anuales" class="enlace-submenu-movil">
-                      <svg class="icono-menu" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10.5 7.5v6M7.5 10.5h6M15.5 15.5L20 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-                      <span>Cuentas anuales</span>
-                    </a>
-                  </li>
-                  <li>
-                    <a href="#revista-caminando" class="enlace-submenu-movil">
-                      <svg class="icono-menu" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 9h4v6H7zM14 9h3M14 12h3M14 15h3" stroke="currentColor" stroke-width="1.8"/></svg>
-                      <span>Revista Caminando</span>
-                    </a>
-                  </li>
+                  <li><a href="actividades.html#campamentos" class="enlace-submenu-movil"><span>Campamentos de verano</span></a></li>
+                  <li><a href="actividades.html#memorias-anuales" class="enlace-submenu-movil"><span>Memorias anuales</span></a></li>
+                  <li><a href="actividades.html#cuentas-anuales" class="enlace-submenu-movil"><span>Cuentas anuales</span></a></li>
+                  <li><a href="actividades.html#revista-caminando" class="enlace-submenu-movil"><span>Revista Caminando</span></a></li>
                 </ul>
               </details>
             </li>
             <li>
-              <a href="#talleres" class="enlace-menu-movil">
+              <a href="talleres.html" class="enlace-menu-movil">
                 <svg class="icono-menu" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1L7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
                 <span>TALLERES</span>
               </a>
@@ -226,7 +250,7 @@
             <div class="contenedor diapositiva__interior">
               <div class="diapositiva__contenido">
                 <span class="etiqueta-destacada etiqueta-destacada--oscura">TALLERES DE AUTONOMÍA Y HABILIDADES</span>
-                <h1>Talleres ocupacionales, digitales y creativos todo el año</h1>
+                <h2 class="diapositiva__titulo">Talleres ocupacionales, digitales y creativos todo el año</h2>
                 <p>Fomentamos el desarrollo personal, la comunicación y la capacitación laboral mediante talleres adaptados a las capacidades e intereses de cada participante.</p>
                 <div class="diapositiva__acciones">
                   <a href="#talleres" class="boton boton--amarillo">Explorar talleres activos</a>
@@ -251,7 +275,7 @@
             <div class="contenedor diapositiva__interior">
               <div class="diapositiva__contenido">
                 <span class="etiqueta-destacada">TRANSPARENCIA Y PARTICIPACIÓN</span>
-                <h1>Memorias anuales, cuentas claras y Revista Caminando</h1>
+                <h2 class="diapositiva__titulo">Memorias anuales, cuentas claras y Revista Caminando</h2>
                 <p>Ponemos a disposición de socios, familias e instituciones toda nuestra documentación anual, auditorías y publicaciones divulgativas.</p>
                 <div class="diapositiva__acciones">
                   <a href="#memorias-anuales" class="boton boton--oscuro">Consultar documentación</a>
@@ -594,50 +618,56 @@
           </div>
           <p class="pie-descripcion">Entidad dedicada al apoyo integral de personas con discapacidad y sus familias mediante talleres, campamentos de verano, ocio inclusivo y defensa de derechos.</p>
           <div class="pie-botones">
-            <a href="#ventana-alta-socio" class="boton boton--amarillo boton--pequeno">HAZTE SOCIO</a>
-            <a href="#talleres" class="boton boton--borde-claro boton--pequeno">VER TALLERES</a>
+            <a href="hazte-socio.html" class="boton boton--amarillo boton--pequeno">HAZTE SOCIO</a>
+            <a href="talleres.html" class="boton boton--borde-claro boton--pequeno">VER TALLERES</a>
           </div>
         </div>
 
-        <div class="pie-columna">
-          <h3>Navegación</h3>
+        <nav class="pie-columna" aria-label="Navegación del pie">
+          <h2>Navegación</h2>
           <ul>
-            <li><a href="#bienvenida">Bienvenida</a></li>
-            <li><a href="#galeria">Galería</a></li>
-            <li><a href="#ventana-alta-socio">Hazte socio</a></li>
-            <li><a href="#actividades">Actividades</a></li>
-            <li><a href="#talleres">Talleres</a></li>
+            <li><a href="index.html">Bienvenida</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+            <li><a href="hazte-socio.html">Hazte socio</a></li>
+            <li><a href="actividades.html">Actividades</a></li>
+            <li><a href="talleres.html">Talleres</a></li>
           </ul>
-        </div>
+        </nav>
+
+        <nav class="pie-columna" aria-label="Transparencia">
+          <h2>Transparencia</h2>
+          <ul>
+            <li><a href="actividades.html#memorias-anuales">Memorias anuales</a></li>
+            <li><a href="actividades.html#cuentas-anuales">Cuentas anuales</a></li>
+            <li><a href="actividades.html#revista-caminando">Revista Caminando</a></li>
+            <li><a href="actividades.html#campamentos">Campamentos de verano</a></li>
+          </ul>
+        </nav>
 
         <div class="pie-columna">
-          <h3>Transparencia</h3>
-          <ul>
-            <li><a href="#memorias-anuales">Memorias anuales</a></li>
-            <li><a href="#cuentas-anuales">Cuentas anuales</a></li>
-            <li><a href="#revista-caminando">Revista Caminando</a></li>
-            <li><a href="#ventana-informacion">Subvenciones y proyectos</a></li>
-          </ul>
+          <h2>Contacto y Atención</h2>
+          <address class="pie-direccion">
+            <span>Calle Ejemplo, 12 · 19001 Guadalajara</span>
+            <a href="tel:+34949000000">949 000 000</a>
+            <a href="mailto:info@asociacioncaminando.org">info@asociacioncaminando.org</a>
+            <span>Lunes a viernes · 9:00 – 14:00</span>
+          </address>
+          <a href="#ventana-socios" class="pie-acceso">Área privada de socios →</a>
         </div>
+      </div>
 
-        <div class="pie-columna">
-          <h3>Contacto y Atención</h3>
-          <ul>
-            <li><a href="#ventana-informacion">Solicitar información</a></li>
-            <li><a href="#ventana-informacion">Atención a familias</a></li>
-            <li><a href="#ventana-socios">Área privada de socios</a></li>
-            <li><a href="#inicio">Volver arriba ↑</a></li>
-          </ul>
-        </div>
+      <div class="contenedor pie-mapa">
+        <iframe src="https://www.google.com/maps?q=Guadalajara,+España&amp;output=embed" title="Mapa de la ubicación de la Asociación Caminando en Guadalajara" loading="lazy"></iframe>
       </div>
 
       <div class="pie-sitio__inferior">
         <div class="contenedor pie-sitio__inferior-interior">
           <p>Asociación Caminando 2026. Todos los derechos reservados. | Entidad sin ánimo de lucro.</p>
           <div class="enlaces-legales">
-            <a href="#bienvenida">Aviso Legal</a>
-            <a href="#bienvenida">Política de Privacidad</a>
-            <a href="#bienvenida">Política de Cookies</a>
+            <a href="#inicio">Aviso Legal</a>
+            <a href="#inicio">Política de Privacidad</a>
+            <a href="#inicio">Política de Cookies</a>
+            <a href="#inicio">Volver arriba ↑</a>
           </div>
         </div>
       </div>
