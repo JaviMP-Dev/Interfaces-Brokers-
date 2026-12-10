@@ -77,9 +77,11 @@ Va en el `<head>` de todas las páginas, justo debajo de `meta robots`. El domin
 |---|---|
 | `<link rel="canonical">` | Indica la URL «oficial» de cada página. Así Google no cuenta como páginas distintas `index.html`, `/` o la misma URL con `?q=...`. |
 | **Open Graph** (`og:title`, `og:description`, `og:image`, `og:url`, `og:type`, `og:locale`, `og:site_name`) | Controla cómo se ve el enlace al compartirlo en WhatsApp, Facebook, LinkedIn o Telegram: título, texto e imagen. |
-| `twitter:card` | Lo mismo para X/Twitter, con la imagen en grande (`summary_large_image`). |
-| `imagenes/compartir.png` | Imagen de 1200 × 630 px, que es el tamaño recomendado para redes. Lleva el logo, el lema y el mensaje principal. |
-| **Favicon** | `favicon.svg` (navegadores modernos), `favicon-32.png` (los antiguos), `favicon-180.png` (icono al guardar la web en el móvil) y `favicon-512.png` (logo de los datos estructurados). |
+| **Twitter Card** (`twitter:card`, `twitter:title`, `twitter:description`, `twitter:image`, `twitter:image:alt`) | Lo mismo para X/Twitter, con la imagen en grande (`summary_large_image`). `twitter:site` está preparado pero **comentado**: hay que poner la cuenta real de la asociación si tiene una. |
+| `<meta name="keywords">` | Palabras clave de cada página. Google ya no las tiene en cuenta (analiza el contenido por su cuenta), pero se incluyen porque lo pide el enunciado de clase. |
+| `hreflang="es-ES"` y `hreflang="x-default"` | Indican el idioma y la región de cada página y cuál es la versión por defecto. Como la web solo está en español, las dos apuntan a la propia página. |
+| `imagenes/compartir.jpg` | Imagen de 1200 × 630 px, que es el tamaño recomendado para redes. Lleva el logo, el lema y el mensaje principal. Va en **JPG** porque no tiene partes transparentes (el PNG solo compensa cuando hay transparencia). |
+| **Favicon** | `favicon.ico` en la raíz con `<link rel="shortcut icon">` (como en los apuntes, varios tamaños dentro: 16, 32 y 48 px), además de `favicon.svg` (navegadores modernos), `favicon-32.png` (los antiguos), `favicon-180.png` (icono al guardar la web en el móvil) y `favicon-512.png` (logo de los datos estructurados). |
 | `meta theme-color` | En el móvil, la barra del navegador se pone del amarillo de la marca. |
 | **Datos estructurados (JSON-LD)** | Información en un formato que Google entiende directamente. En `index.html` va de tipo `NGO` (ONG), con nombre, dirección, teléfono, correo y horario, lo que ayuda en el SEO local y en la ficha de Google. En las páginas interiores va de tipo `BreadcrumbList`, igual que las migas de pan visibles, para que Google muestre la ruta en los resultados. |
 | `sitemap.xml` | Lista de las páginas públicas con su fecha y prioridad, para que Google las encuentre todas. La guía de estilos no aparece. |
@@ -102,7 +104,9 @@ Comprobación: se puede pegar cada página en el **Validador de Schema.org** (va
 - [x] `header`, `nav`, `main`, `section`, `article`, `aside`, `footer` y `address`
 - [x] `canonical` en todas las páginas
 - [x] Open Graph y Twitter Card con imagen de 1200 × 630
-- [x] Favicon en SVG y PNG
+- [x] Favicon en `.ico`, SVG y PNG
+- [x] `meta keywords` y `hreflang` (`es-ES` y `x-default`) en todas las páginas
+- [x] Twitter Card completa (falta `twitter:site`, que necesita la cuenta real)
 - [x] Datos estructurados JSON-LD (`NGO` en la portada, `BreadcrumbList` en las demás)
 - [x] `sitemap.xml` y `robots.txt`
 - [ ] Confirmar el dominio definitivo y cambiarlo si no es asociacioncaminando.org
