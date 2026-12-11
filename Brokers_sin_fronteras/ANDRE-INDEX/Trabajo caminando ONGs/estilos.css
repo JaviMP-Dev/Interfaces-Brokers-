@@ -1,0 +1,170 @@
+/* COLORES (regla 60-30-10)
+   60% amarillo claro: fondo
+   30% amarillo: header, footer y cabeceras
+   10% dorado: barra del menú, títulos h2 y botones */
+:root {
+    --amarillo-claro: #FFF8E1;
+    --amarillo: #F4B400;
+    --dorado: #7A5200;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--amarillo-claro);
+    color: #1A1A1A;
+    line-height: 1.5;
+}
+
+/* HEADER */
+header {
+    background-color: var(--amarillo);
+    padding-top: 30px;
+    text-align: center;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #1A1A1A;
+    text-decoration: none;
+}
+
+nav {
+    background-color: var(--dorado);
+    margin-top: 15px;
+    padding: 12px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+nav a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* CONTENIDO */
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h1 {
+    background-color: var(--amarillo);
+    padding: 50px 20px;
+    text-align: center;
+}
+
+h2 {
+    background-color: var(--dorado);
+    color: white;
+    padding: 8px 12px;
+    margin-top: 40px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.cajas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.caja {
+    width: 28%;
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 15px;
+}
+
+.boton {
+    display: inline-block;
+    background-color: var(--dorado);
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+}
+
+/* TABLAS */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: var(--amarillo);
+}
+
+/* FORMULARIOS */
+form {
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 20px;
+    max-width: 500px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+
+button {
+    margin-top: 15px;
+    background-color: var(--dorado);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+}
+
+/* FOOTER */
+footer {
+    background-color: var(--amarillo);
+    padding: 70px 20px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+footer a {
+    color: #1A1A1A;
+}
+
+/* MÓVIL */
+@media (max-width: 700px) {
+    .caja {
+        width: 100%;
+    }
+}
